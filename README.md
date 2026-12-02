@@ -36,7 +36,7 @@
 | 25-Nov-2026 | *python flask framework indroduction and curd methods using mysql* |
 | 26-Nov-2026 | *python FastApi with mysql CURD operations ,corss,websockets,jwt and fastApi inbuilt features* |
 | 27-Nov-2026 | *llm connect to mysql and perform natural language questions to fetch the data from mysql* |
-|  | ** |
+| 01-Dec-2026 | *gen Ai introduction and how llm will working and all * |
 |  | ** |
 |  | ** |
 |  | ** |
