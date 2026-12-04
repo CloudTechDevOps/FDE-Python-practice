@@ -36,10 +36,10 @@
 | 25-Nov-2026 | *python flask framework indroduction and curd methods using mysql* |
 | 26-Nov-2026 | *python FastApi with mysql CURD operations ,corss,websockets,jwt and fastApi inbuilt features* |
 | 27-Nov-2026 | *llm connect to mysql and perform natural language questions to fetch the data from mysql* |
-| 01-Dec-2026 | *gen Ai introduction and how llm will working and all * |
-|  | ** |
-|  | ** |
-|  | ** |
+| 01-Dec-2026 | *gen Ai introduction and how llm will working procress * |
+| 02-Dec-2026 | *gen ai models calling by using python sdks and open weight and closed weight modles differences * |
+| 03-Dec-2026 | *token pricings based on models and local deployment of models like olama and gemma * |
+| 04-Dec-2026 | *gen ai langchain init chat models* |
 |  | ** |
 |  | ** |
 |  | ** |
