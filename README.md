@@ -40,12 +40,12 @@
 | 02-Dec-2026 | *gen ai models calling by using python sdks and open weight and closed weight modles differences * |
 | 03-Dec-2026 | *token pricings based on models and local deployment of models like olama and gemma * |
 | 04-Dec-2026 | *gen ai langchain init chat models* |
-|  | ** |
-|  | ** |
-|  | ** |
-|  | ** |
-|  | ** |
-|  | ** |
+| 07-Dec-2026 | ** |
+| 08-Dec-2026 | *prompting fundamentals such as zero,one and few shot promptings and prompt designs * |
+| 09-Dec-2026 | *langchain chat prompt templates* |
+| 10-Dec-2026 | *prompt template and chain prompt template* |
+| 11-Dec-2026 | *LCEL and stroutput praser discussions * |
+| 02-Dec-2026 | *aws cloud introduction and networking basis * |
 |  | ** |
 |  | ** |
 |  | ** |
