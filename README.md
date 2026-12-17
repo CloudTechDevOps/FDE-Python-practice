@@ -47,7 +47,7 @@
 | 11-Dec-2026 | *LCEL and stroutput praser discussions* |
 | 12-Dec-2026 | *aws cloud introduction and networking basis* |
 | 15-Dec-2026 | *langchain tools introduction* |
-| 16-Dec-2026 | *calling of wether ,railway and mathamatical oprations tools practical * |
+| 16-Dec-2026 | *calling of wether ,railway and mathamatical oprations tools practical* |
 |  | ** |
 |  | ** |
 |  | ** |
