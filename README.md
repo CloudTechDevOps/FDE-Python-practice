@@ -45,9 +45,9 @@
 | 09-Dec-2026 | *langchain chat prompt templates* |
 | 10-Dec-2026 | *prompt template and chain prompt template* |
 | 11-Dec-2026 | *LCEL and stroutput praser discussions* |
-| 02-Dec-2026 | *aws cloud introduction and networking basis* |
-|  | ** |
-|  | ** |
+| 12-Dec-2026 | *aws cloud introduction and networking basis* |
+| 15-Dec-2026 | *langchain tools introduction* |
+| 16-Dec-2026 | *calling of wether ,railway and mathamatical oprations tools practical * |
 |  | ** |
 |  | ** |
 |  | ** |
