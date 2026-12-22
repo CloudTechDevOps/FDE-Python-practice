@@ -9,11 +9,11 @@
 
 | Date | Topics Covered |
 |---|---|
-| 26-Oct-2026 | *Python Introduction, Fundamentals, and Basic Code* |
-| 27-Oct-2026 | *Python Variables and Identifiers* |
-| 28-Oct-2026 | *Literals, Constants, and Operators in Python* |
-| 29-Oct-2026 | *Assignment and Bitwise Operators in Python* |
-| 30-Oct-2026 | *Data Types, Type Conversion, and f-Strings in Python* |
+| 26-Oct-2026  | *Python Introduction, Fundamentals, and Basic Code* |
+| 27-Oct-2026  | *Python Variables and Identifiers* |
+| 28-Oct-2026  | *Literals, Constants, and Operators in Python* |
+| 29-Oct-2026  | *Assignment and Bitwise Operators in Python* |
+| 30-Oct-2026  | *Data Types, Type Conversion, and f-Strings in Python* |
 | 31-Oct-2026 | *Doubt claering session* |
 | 02-Nov-2026 | *Conditions statements (if,else,elif)* |
 | 03-Nov-2026 | *For Loop Python* |
