@@ -8,7 +8,7 @@
 ## 📚 Daily Learning Log
 
 | Date | Topics Covered |
-|---|---|
+|--- |--- |
 | 26-Oct-2026  | *Python Introduction, Fundamentals, and Basic Code* |
 | 27-Oct-2026  | *Python Variables and Identifiers* |
 | 28-Oct-2026  | *Literals, Constants, and Operators in Python* |
