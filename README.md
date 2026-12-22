@@ -9,11 +9,11 @@
 
 | Date | Topics Covered |
 |---|---|
-| 26-Oct-2026 | Python Introduction, Fundamentals, and Basic Code |
-| 27-Oct-2026 | Python Variables and Identifiers |
-| 28-Oct-2026 | Literals, Constants, and Operators in Python |
-| 29-Oct-2026 | Assignment and Bitwise Operators in Python |
-| 30-Oct-2026 | Data Types, Type Conversion, and f-Strings in Python |
+| 26-Oct-2026 | *Python Introduction, Fundamentals, and Basic Code* |
+| 27-Oct-2026 | *Python Variables and Identifiers* |
+| 28-Oct-2026 | *Literals, Constants, and Operators in Python* |
+| 29-Oct-2026 | *Assignment and Bitwise Operators in Python* |
+| 30-Oct-2026 | *Data Types, Type Conversion, and f-Strings in Python* |
 | 31-Oct-2026 | *Doubt claering session* |
 | 02-Nov-2026 | *Conditions statements (if,else,elif)* |
 | 03-Nov-2026 | *For Loop Python* |
@@ -36,11 +36,11 @@
 | 25-Nov-2026 | *python flask framework indroduction and curd methods using mysql* |
 | 26-Nov-2026 | *python FastApi with mysql CURD operations ,corss,websockets,jwt and fastApi inbuilt features* |
 | 27-Nov-2026 | *llm connect to mysql and perform natural language questions to fetch the data from mysql* |
-| 01-Dec-2026 | *gen Ai introduction and how llm will working procress * |
+| 01-Dec-2026 | *gen Ai introduction and how llm will working procress* |
 | 02-Dec-2026 | *gen ai models calling by using python sdks and open weight and closed weight modles differences* |
 | 03-Dec-2026 | *token pricings based on models and local deployment of models like olama and gemma* |
 | 04-Dec-2026 | *gen ai langchain init chat models* |
-| 07-Dec-2026 | *llm components such as top k, top p and temperatures * |
+| 07-Dec-2026 | *llm components such as top k, top p and temperatures* |
 | 08-Dec-2026 | *prompting fundamentals such as zero,one and few shot promptings and prompt designs* |
 | 09-Dec-2026 | *langchain chat prompt templates* |
 | 10-Dec-2026 | *prompt template and chain prompt template* |
