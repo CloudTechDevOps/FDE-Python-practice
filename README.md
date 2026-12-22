@@ -50,8 +50,8 @@
 | 16-Dec-2026 | *calling of wether ,railway and mathamatical oprations tools practical* |
 | 17-Dec-2026 | *tool call using binding method* |
 | 18-Dec-2026 | *Ai agent creation and invoking user creation ,intigration of tools and llm* |
-|  | ** |
-|  | ** |
+| 19-Dec-2026 | *MCP Basics, FastMCP Server, MCP Tools, Client Integration, LangChain Agents, External APIs, SQLite, MongoDB, and MCP vs Traditional Integration* |
+| 21-Dec-2026 | *LangChain Memory, Short-Term Memory, Long-Term Memory, Conversation History, Context Management, and Persistent Memory* |
 |  | ** |
 |  | ** |
 |  | ** |
