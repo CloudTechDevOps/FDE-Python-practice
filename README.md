@@ -54,7 +54,7 @@
 | 21-Dec-2026 | *LangChain Memory, Short-Term Memory, Long-Term Memory, Conversation History, Context Management, and Persistent Memory* |
 | 22-Dec-2026 | *langchain memory continution* |
 | 23-Dec-2026 | *what is rag and rag intrduction* |
-|  | ** |
+| 28-Dec-2026 | *Document Loaders in LangChain – PDF, Text, CSV, Word, YouTube Transcripts & Multiple File Uploads* |
 |  | ** |
 |  | ** |
 |  | ** |
