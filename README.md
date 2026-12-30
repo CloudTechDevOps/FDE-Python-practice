@@ -55,8 +55,8 @@
 | 22-Dec-2026 | *langchain memory continution* |
 | 23-Dec-2026 | *what is rag and rag intrduction* |
 | 28-Dec-2026 | *Document Loaders in LangChain – PDF, Text, CSV, Word, YouTube Transcripts & Multiple File Uploads* |
-|  | ** |
-|  | ** |
+| 29-Dec-2026 | *Rag chunking,CharacterTextSplitter method* |
+| 30-Dec-2026 | *Rag chunking concepts diff between RecursiveCharacterTextSplitter and CharacterTextSplitter ,TokenSplitter, metadata method* |
 |  | ** |
 |  | ** |
 |  | ** |
